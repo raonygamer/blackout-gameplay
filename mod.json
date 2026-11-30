@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 2,
+  "id": "blackout-gameplay",
+  "uuid": "2edf3ef0-578a-47c3-8eb5-89c418ce5b44",
+  "name": "Blackout Gameplay",
+  "version": "1.0.0",
+  "author": "BLACK-XBERecomp contributors",
+  "description": "Black Ops mission options and the optional M16A2.",
+  "dependencies": []
+}
