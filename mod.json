@@ -8,5 +8,6 @@
   "author": "rydev",
   "description": "Black Ops mission options and the optional M16A2.",
   "dependencies": [],
-  "defaultEnabled": true
+  "defaultEnabled": true,
+  "requiresRestart": true
 }
