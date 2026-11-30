@@ -7,5 +7,6 @@
   "version": "1.0.0",
   "author": "BLACK-XBERecomp contributors",
   "description": "Black Ops mission options and the optional M16A2.",
-  "dependencies": []
+  "dependencies": [],
+  "defaultEnabled": true
 }
