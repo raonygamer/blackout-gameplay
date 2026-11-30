@@ -62,7 +62,7 @@ bool RegisterBlackOps(const blackout::ModAPI* api, const char* directory) {
     s_Preference = std::filesystem::u8path(directory) / "m16a2.txt";
     int enabled = 1;
     if (std::ifstream(s_Preference) >> enabled) s_Rifle = enabled != 0;
-    return api->RegisterHook(api->Owner, 0x124cf0, StartMission, &s_StartMission) &&
-           api->RegisterHook(api->Owner, 0x1f3cc0, LoadWeapon, &s_LoadWeapon) &&
-           api->PublishService(api->Owner, "mission.blackops.1", &s_Menu);
+    return api->registerHook(0x124cf0, StartMission, &s_StartMission) &&
+           api->registerHook(0x1f3cc0, LoadWeapon, &s_LoadWeapon) &&
+           api->publishService("mission.blackops.1", &s_Menu);
 }
